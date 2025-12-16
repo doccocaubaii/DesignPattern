@@ -2,18 +2,18 @@ package Behavioral;
 
 interface IExport
 {
-  void ExportFile(String fileName);
+  void exportFile(String fileName);
 }
 
 class ExportJPG implements IExport {
-  public void ExportFile(String fileName)
+  public void exportFile(String fileName)
   {
     System.out.println("Export file: '" + fileName + ".JPG' successfully");
   }
 }
 
 class ExportPDF implements IExport {
-  public void ExportFile(String fileName)
+  public void exportFile(String fileName)
   {
     System.out.println("Export file: '" + fileName  + ".PDF' successfully");
   }
@@ -21,7 +21,7 @@ class ExportPDF implements IExport {
 
 class ExportPNG implements IExport
 {
-  public void ExportFile(String fileName)
+  public void exportFile(String fileName)
   {
     System.out.println("Export file: '" + fileName + ".PNG' successfully");
   }
@@ -42,7 +42,7 @@ class ExportContext
   }
   public void CreateArchive(String fileName)
   {
-    Export.ExportFile(fileName);
+    Export.exportFile(fileName);
   }
 }
 
